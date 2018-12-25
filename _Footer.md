@@ -1,1 +1,1 @@
-Copyright Cornell University (2018-)
+Copyright Cornell University (2018-). Maintained by Dipendra Misra (http://www.dipendramisra.com)
