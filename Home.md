@@ -31,7 +31,7 @@ The environment agnostic packages provide the real functionality and are designe
 
     2. ``auxiliary_objective``: Contains code for computing objective which could be added to the main loss to help learning.
 
-    3. ``single_client``: Contains synchronized learning using a single client.
+    3. ``single_client``: Contains code for performing synchronized learning using a single client.
 
 3. ``agents``: Contains code for representing an agent. For example, it contains a class for representing the [observed agent state](https://github.com/clic-lab/ciff/blob/master/src/agents/replay_memory_item.py) for making decision.
 
