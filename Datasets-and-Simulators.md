@@ -74,7 +74,7 @@ These files are in JSON format and together contain 6000 natural language paragr
 
 ### LANI Simulator:
 
-LANI simulator was built using Unity3D game engine. It can be found [here](http://clic.nlp.cornell.edu/resources/Misra-EMNLP-2018/Dataset_and_Simulators/simulators/nav_drone/) and the build file is [here](http://clic.nlp.cornell.edu/resources/Misra-EMNLP-2018/Dataset_and_Simulators/simulators/nav_drone/NavDroneLinuxBuild.x86_64). CIFF launches these build programmatically so you don't have to worry about how to run these builds. If you are interested in the Unity3D source code then please send us an email.
+LANI simulator was built using [Unity3D game engine](https://unity.com/). It can be found [here](http://clic.nlp.cornell.edu/resources/Misra-EMNLP-2018/Dataset_and_Simulators/simulators/nav_drone/) and the build file is [here](http://clic.nlp.cornell.edu/resources/Misra-EMNLP-2018/Dataset_and_Simulators/simulators/nav_drone/NavDroneLinuxBuild.x86_64). CIFF launches these build programmatically so you don't have to worry about how to run these builds. If you are interested in the Unity3D source code then please send us an email.
 
 ## CHAI Dataset
 
