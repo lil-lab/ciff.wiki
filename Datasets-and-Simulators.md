@@ -54,15 +54,23 @@ The train, test and dev files can be accessed at:
 These files are in JSON format and together contain 6000 natural language paragraphs (a paragraph is a sequence of instructions). A single entry in the JSON contains the following key:
 
 * **id**: a unique problem id for this paragraph.
+
 * **instructions**: A paragraph that has been segmented into separate instructions. In order to get the original paragraph, simply concatenate the instructions in this list.
+
 * **num_tokens**: Number of tokens in each segment.
-* **start_x** and **start_z**: x-coordinate (z-coordinate) of agent's start position at the beginning of segments. The list follows the same order as segments in the instructions.  
+
+* **start_x** and **start_z**: x-coordinate (z-coordinate) of agent's start position at the beginning of segments. The list follows the same order as segments in the instructions. 
+ 
 * **end_x** and **end_z**: x-coordinate (z-coordinate) of agent's final position at the beginning of segments. The list follows the same order as segments in the instructions. From definition it follows, end_x[i] = start_x[i+1].
 * **start_rot** and **end_rot**: The horizontal rotation angle (yaw) of agent's start (final) position at the beginning of segments. The list follows the same order as segments in the instructions. Rotations are measured using an absolute coordinate system (i.e. not in the agent's frame of reference).
+
 * **moves**: Contains gold execution for all segments. L means left turn, R means right turn and F means forward. All demonstrations terminate by taking the stop action.
-* **path_file**: The file name of the file containing the agent's path information
+
+* **path_file**: The file name of the file containing the agent's path information.
+
 * **config_file**: The file name of the file containing the land space configuration (choice of landmark and their position and rotation).
-* **valid**: Valid is a validation key that we use for filtering the data. Valid being set to False means a  mechanical tech worker flagged the instruction as being spam and didn’t complete the trajectory.
+
+* **valid**: Valid is a validation key that we use for filtering the data. Valid being set to False means a  mechanical tech worker flagged the instruction as being spam and didn’t complete the trajectory. We don't use invalid instructions.
 
 
 ## CHAI Dataset
