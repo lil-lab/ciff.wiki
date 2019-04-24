@@ -1,6 +1,6 @@
-To Come
+CIFF comes with the following tasks.
 
-## Blocks Dataset
+## 1. Blocks: Manipulating blocks on a Map
 
 Block world task and dataset were introduced by Bisk et al., 2016. In Misra et al., 2017 we introduced an additional simulator developed using Unity3D for interactive experiments. The dataset and simulator can be downloaded with CIFF (please see README.md) for more details. 
 
@@ -38,7 +38,7 @@ The simulator file and support files are available for the Linux system [here](h
 The block world build was created using [Unity3D game engine](https://unity.com/). Please find the Unity3D source file for the block world [here](https://github.com/clic-lab/blocks/tree/master/BlockWorldSimulator). We use the Unity3D community edition which is made publicly available for free.
 
 
-## LANI Dataset
+## 2. LANI: Navigation in a 3D Landspace
 
 LANI dataset was introduced in Misra et al, EMNLP 2018. It contains instructions for navigation in an open 3D land space. There are several landmarks (chosen from 63 unique landmarks) that are placed in the land space and the instruction places constraints on how the agent should navigate.
 
@@ -76,10 +76,10 @@ These files are in JSON format and together contain 6000 natural language paragr
 
 LANI simulator was built using [Unity3D game engine](https://unity.com/). It can be found [here](http://clic.nlp.cornell.edu/resources/Misra-EMNLP-2018/Dataset_and_Simulators/simulators/nav_drone/) and the build file is [here](http://clic.nlp.cornell.edu/resources/Misra-EMNLP-2018/Dataset_and_Simulators/simulators/nav_drone/NavDroneLinuxBuild.x86_64). CIFF launches these build programmatically so you don't have to worry about how to run these builds. If you are interested in the Unity3D source code then please send us an email.
 
-## CHAI Dataset
+## 3. CHAI: Navigation and Manipulation in a 3D House
 
 To Come
 
-## Touchdown Dataset
+## 4. Touchdown: Navigation in Google Street View World
 
 To Come
