@@ -1,6 +1,6 @@
 CIFF comes with the following tasks.
 
-## 1. Blocks: Manipulating blocks on a Map
+## 1. Blocks: Manipulating Blocks on a Map
 
 Block world task and dataset were introduced by Bisk et al., 2016. In Misra et al., 2017 we introduced an additional simulator developed using Unity3D for interactive experiments. The dataset and simulator can be downloaded with CIFF (please see README.md) for more details. 
 
