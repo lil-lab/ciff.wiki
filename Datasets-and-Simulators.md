@@ -78,7 +78,7 @@ LANI simulator was built using [Unity3D game engine](https://unity.com/). It can
 
 ## 3. CHAI: Navigation and Manipulation in a 3D House
 
-To Come, but for now here https://lil.nlp.cornell.edu/resources/Misra-EMNLP-2018/
+See: https://lil.nlp.cornell.edu/resources/Misra-EMNLP-2018/
 
 ## 4. Touchdown: Navigation in Google Street View World
 
